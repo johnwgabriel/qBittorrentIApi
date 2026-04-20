@@ -3,3 +3,6 @@
 
 # Python virtual environment
 .venv
+
+# Project Specific
+config.ini
